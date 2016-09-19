@@ -4,6 +4,7 @@ If you cannot (because of the security settings on your MAC), use homebrew.
 
 Just follow the instructions outlined here:
 [[http://docs.couchdb.org/en/stable/install/mac.html]]
+[[http://d.pr/i/SySs]]
 
 After installing couchdb, launch it by typing `couchdb`, to verify the setup, type:
 
